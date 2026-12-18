@@ -1,0 +1,39 @@
+Algorithm
+Start.
+Initialize front = -1 and rear = -1.
+Enqueue Operation:
+Check if (rear + 1) % SIZE == front.
+If true, display "Queue is Full".
+Otherwise, insert the element into the queue.
+Update rear = (rear + 1) % SIZE.
+If the queue is empty, set front = 0.
+Dequeue Operation:
+Check if front == -1.
+If true, display "Queue is Empty".
+Otherwise, delete the element at the front.
+If front == rear, set both to -1.
+Otherwise, update front = (front + 1) % SIZE.
+Display Operation:
+If the queue is empty, display "Queue is Empty".
+Otherwise, display all elements from front to rear.
+Repeat the operations as required.
+Stop.
+Input:
+Enqueue: 10
+Enqueue: 20
+Enqueue: 30
+Enqueue: 40
+Display
+Dequeue
+Display
+Enqueue: 50
+Enqueue: 60
+Display
+Output:
+Queue: 10 20 30 40
+
+Deleted: 10
+
+Queue: 20 30 40
+
+Queue: 20 30 40 50 60
