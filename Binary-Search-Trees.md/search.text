@@ -1,0 +1,28 @@
+Algorithm
+Start.
+
+Create a Binary Search Tree (BST).
+
+Insert elements into the BST.
+
+Read the element to be searched.
+
+Check whether the root is NULL.
+
+If the root is NULL, display "Element Not Found".
+
+If the key is equal to the root data, display "Element Found".
+
+If the key is smaller than the root data, search in the left subtree.
+
+If the key is greater than the root data, search in the right subtree.
+
+Repeat until the element is found or the tree becomes NULL.
+
+Stop.
+
+3. Sample Input and Output
+Sample Input 1:
+Enter element to search: 30
+Sample Output 1:
+Element Found
