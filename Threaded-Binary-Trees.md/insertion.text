@@ -1,0 +1,34 @@
+Algorithm
+Start.
+
+Create a new node with the given data.
+
+Initialize left and right thread flags to 1.
+
+If the tree is empty, make the new node the root.
+
+Otherwise, search for the correct insertion position.
+
+If the value is smaller than the current node, move to the left subtree.
+
+If the value is greater, move to the right subtree.
+
+If the required child is a thread, insert the new node there.
+
+Update the predecessor and successor threads.
+
+Update the corresponding thread flag.
+
+Display the inorder traversal.
+
+Stop.
+
+3. Sample Input and Output
+Sample Input:
+Insert: 20
+Insert: 10
+Insert: 30
+Insert: 15
+Insert: 25
+Sample Output:
+Inorder Traversal: 10 15 20 25 30
