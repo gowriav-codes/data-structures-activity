@@ -4,7 +4,7 @@ Initialize front = -1 and rear = -1.
 Enqueue Operation:
 Check if (rear + 1) % SIZE == front.
 If true, display "Queue is Full".
-Otherwise, insert the element into the queue.
+Otherwise, insert the element into the queue
 Update rear = (rear + 1) % SIZE.
 If the queue is empty, set front = 0.
 Dequeue Operation:
