@@ -1,0 +1,30 @@
+Algorithm
+Start.
+
+Create a threaded binary tree.
+
+Set a pointer p to the root node.
+
+If the root is NULL, stop.
+
+Move to the leftmost node using left child links.
+
+Print the current node's data.
+
+If the right thread exists, follow the right thread.
+
+Otherwise, move to the right child and find its leftmost node.
+
+Repeat until the pointer becomes NULL.
+
+Stop.
+
+3. Sample Input and Output
+Binary Tree:
+       20
+      /  \
+     10   30
+Sample Input:
+Binary tree nodes: 20 10 30
+Sample Output:
+Inorder Traversal: 10 20 30
