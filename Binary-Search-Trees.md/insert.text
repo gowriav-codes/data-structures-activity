@@ -1,0 +1,31 @@
+Algorithm
+Start.
+
+Create a Binary Search Tree (BST).
+
+Read the element to be inserted.
+
+If the root is NULL, create a new node and make it the root.
+
+If the new element is smaller than the root, move to the left subtree.
+
+If the new element is greater than the root, move to the right subtree.
+
+Repeat until an empty position is found.
+
+Insert the new node at that position.
+
+Display the BST using inorder traversal.
+
+Stop.
+
+3. Sample Input and Output
+Sample Input:
+Insert: 50
+Insert: 30
+Insert: 70
+Insert: 20
+Insert: 40
+
+Sample Output:
+Inorder Traversal: 20 30 40 50 70
