@@ -1,0 +1,44 @@
+Algorithm
+Start.
+
+Initialize all hash table positions to -1.
+
+Read the number of elements.
+
+Read the elements one by one.
+
+Calculate the hash index using key % SIZE.
+
+Check whether the calculated position is empty.
+
+If empty, insert the element.
+
+If occupied, check the next position using linear probing.
+
+Repeat until an empty position is found.
+
+Display the hash table.
+
+Stop.
+
+3. Sample Input and Output
+Sample Input:
+Enter number of elements: 5
+Enter elements:
+10
+20
+30
+40
+50
+Sample Output:
+Hash Table:
+0 : 10
+1 : 20
+2 : 30
+3 : 40
+4 : 50
+5 : -1
+6 : -1
+7 : -1
+8 : -1
+9 : -1
