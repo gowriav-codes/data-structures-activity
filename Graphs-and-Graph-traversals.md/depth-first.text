@@ -1,0 +1,30 @@
+. Algorithm
+Start.
+
+Create a binary tree.
+
+Check whether the root is NULL.
+
+If the root is not NULL:
+
+Visit and print the root node.
+
+Traverse the left subtree recursively.
+
+Traverse the right subtree recursively.
+
+Continue until all nodes are visited.
+
+Stop.
+
+3. Sample Input and Output
+Binary Tree:
+        1
+       / \
+      2   3
+     / \
+    4   5
+Sample Input:
+Binary tree nodes: 1 2 3 4 5
+Sample Output:
+Depth First Search: 1 2 4 5 3
