@@ -1,0 +1,22 @@
+Algorithm
+
+Start.
+Read the infix expression.
+Initialize an empty stack.
+Scan the expression from left to right.
+If the character is an operand, add it to the postfix expression.
+If the character is (, push it onto the stack.
+If the character is ), pop operators until ( is found.
+If the character is an operator, check its precedence.
+Pop operators with higher or equal precedence and add them to the postfix expression.
+Push the current operator onto the stack.
+Repeat until the entire expression is scanned.
+Pop all remaining operators from the stack.
+Display the postfix expression.
+Stop.
+
+Input:
+A+B*C
+
+Output:
+ABC*+
