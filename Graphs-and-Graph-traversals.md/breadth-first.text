@@ -1,0 +1,34 @@
+Algorithm
+Start.
+
+Create a binary tree.
+
+Initialize an empty queue.
+
+Insert the root node into the queue.
+
+Repeat until the queue becomes empty:
+
+Remove the front node from the queue.
+
+Print the node's data.
+
+If the left child exists, insert it into the queue.
+
+If the right child exists, insert it into the queue.
+
+Continue until all nodes are visited.
+
+Stop.
+
+3. Sample Input and Output
+Binary Tree:
+        1
+       / \
+      2   3
+     / \
+    4   5
+Sample Input:
+Binary tree nodes: 1 2 3 4 5
+Sample Output:
+Breadth First Traversal: 1 2 3 4 5
